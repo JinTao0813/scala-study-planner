@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.geometry.Point3D?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+
+<AnchorPane prefHeight="800.0" prefWidth="1600.0" stylesheets="@DarkTheme.css" xmlns="http://javafx.com/javafx/8.0.171" xmlns:fx="http://javafx.com/fxml/1" fx:controller="jt.studyplanner.view.RevisionViewController">
+    <children>
+        <BorderPane AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+
+            <top>
+                <!-- Top Section for Subject and Chapter Selection -->
+                <VBox spacing="10" BorderPane.alignment="TOP_CENTER">
+                    <HBox alignment="CENTER" prefHeight="70.0" prefWidth="1600.0" spacing="10">
+                  <Button onAction="#showRevisionEditDialog" text="Edit Questions" />
+                        <Label text="Subject:" />
+                        <ComboBox fx:id="subjectComboBox" promptText="Please Select..." />
+                        <Label text="Chapter:" />
+                        <ComboBox fx:id="chapterComboBox" promptText="Please Select..." />
+                        <Button onAction="#loadQuestions" style="-fx-background-color: #69D87C;" text="Start" />
+                        <VBox.margin>
+                            <Insets />
+                        </VBox.margin>
+                    </HBox>
+                </VBox>
+            </top>
+
+            <center>
+                <!-- Center Section for Flashcard Display using StackPane -->
+                <StackPane fx:id="flashcardPane" alignment="CENTER" maxHeight="500.0" maxWidth="1200.0" prefHeight="600.0" prefWidth="1000.0" styleClass="stack-pane" stylesheets="@DarkTheme.css">
+                    <!-- Front side of the flashcard (Question) -->
+                    <Label fx:id="flashcardFrontLabel" style="-fx-font-size: 18px; -fx-text-alignment: center;" text="Question" />
+                    <!-- Back side of the flashcard (Answer) -->
+                    <Label fx:id="flashcardBackLabel" style="-fx-font-size: 18px; -fx-text-alignment: center;" text="Answer" visible="false" />
+               <rotationAxis>
+                  <Point3D x="1.0" y="1.0" z="1.0" />
+               </rotationAxis>
+                </StackPane>
+            </center>
+
+            <bottom>
+                <!-- Bottom Section for Navigation and Content Management -->
+                <VBox alignment="TOP_CENTER" prefHeight="75.0" prefWidth="1600.0" spacing="10" BorderPane.alignment="BOTTOM_CENTER">
+                    <HBox alignment="CENTER" prefHeight="75.0" prefWidth="1600.0" spacing="10">
+                        <Button onAction="#showPreviousQuestion" text="Previous" />
+                  <Label fx:id="revisionTrackerLabel1" style="-fx-font-size: 16px; -fx-text-alignment: center;" text="Question 0 of 0" />
+                        <Button onAction="#showNextQuestion" text="Next" />
+                    </HBox>
+                </VBox>
+            </bottom>
+
+        </BorderPane>
+    </children>
+</AnchorPane>

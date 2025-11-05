@@ -1,0 +1,186 @@
+@font-face {
+    font-family: 'Amaranth';
+    src: url('/fonts/Amaranth-Bold.ttf');
+}
+
+.button.active {
+    -fx-background-color: #444444; /* Darker background for active button */
+    -fx-text-fill: #FFD700; /* Gold text for active button */
+}
+
+.root, .pane, .button, .label, .text-field, .date-picker, .combo-box, .check-box, .radio-button {
+    -fx-font-family: "Amaranth";
+    -fx-font-size: 16px; /* Set font size to 16px for all these elements */
+}
+
+/* Root container */
+.root {
+    -fx-background-color: #1B1A1A; /* Dark gray background */
+    -fx-text-fill: #FBF5F3; /* White text */
+    -fx-font-family: "Amaranth"; /* Font family */
+    -fx-font-size: 16px; /* Font size */
+    -fx-border-width: 0;
+    -fx-padding: 0;
+}
+
+/* General styling for all panes */
+.pane {
+    -fx-background-color: #1B1A1A; /* Dark gray background */
+    -fx-text-fill: #FBF5F3; /* White text */
+    -fx-font-family: "Amaranth"; /* Font family */
+    -fx-font-size: 16px; /* Font size */
+    -fx-border-width: 0;
+    -fx-padding: 0;
+}
+
+/* Style for StackPane background color */
+.stack-pane {
+    -fx-background-color: #94A2A1; /* Light brownish color */
+    -fx-background-radius: 50px;
+}
+
+/* Styling for SplitPane divider */
+.split-pane .split-pane-divider {
+    -fx-background-color: #4c4d50; /* Custom color for the divider */
+}
+
+.custom-rectangle {
+    -fx-stroke: #94A2A1; /* Custom stroke color */
+    -fx-arc-width: 50px;
+    -fx-arc-height: 50px;
+}
+
+/* Additional styling for specific elements */
+.side-menu, .main-content {
+    -fx-background-color: #1B1A1A; /* Dark gray background */
+}
+
+/* TableView styling */
+.table-view {
+    -fx-background-color: #333333; /* Dark gray background */
+    -fx-border-color: #444444; /* Medium gray border */
+    -fx-border-width: 1px;
+}
+
+/* TableColumn headers */
+.table-view .column-header {
+    -fx-background-color: #444444; /* Slightly lighter dark gray */
+    -fx-text-fill: #FBF5F3; /* White text */
+    -fx-font-size: 16px; /* Font size */
+}
+
+/* Button styling */
+.button {
+    -fx-background-color: #555555; /* Darker gray background */
+    -fx-text-fill: #FBF5F3; /* White text */
+    -fx-font-family: "Amaranth"; /* Font family */
+    -fx-font-size: 16px; /* Font size */
+    -fx-padding: 10px 20px;
+    -fx-border-radius: 5px;
+    -fx-background-radius: 50px;
+}
+
+.button:hover {
+    -fx-background-color: #666666; /* Slightly lighter gray on hover */
+}
+
+.button:disabled {
+    -fx-background-color: #444444; /* Dark gray background when disabled */
+    -fx-text-fill: #888888; /* Light gray text when disabled */
+}
+
+/* Label styling */
+.label {
+    -fx-text-fill: #FBF5F3; /* White text */
+    -fx-font-size: 18px; /* Font size */
+    -fx-font-family: "Amaranth"; /* Font family */
+}
+
+/* TextField styling */
+.text-field {
+    -fx-background-color: #333333; /* Dark gray background */
+    -fx-text-fill: #FBF5F3; /* White text */
+    -fx-border-color: #444444; /* Medium gray border */
+    -fx-border-width: 1px;
+    -fx-font-size: 16px; /* Font size */
+    -fx-border-radius: 50px;
+    -fx-background-radius: 50px;
+}
+
+.text-field:focused {
+    -fx-border-color: #666666; /* Lighter gray border when focused */
+}
+
+/* DatePicker styling */
+.date-picker {
+    -fx-background-color: #333333; /* Dark gray background */
+    -fx-text-fill: #FBF5F3; /* White text */
+    -fx-border-color: #444444; /* Medium gray border */
+    -fx-border-width: 1px;
+    -fx-font-size: 16px; /* Font size */
+}
+
+.date-picker .text-field {
+    -fx-background-color: transparent; /* Transparent background for the text field inside */
+}
+/* ComboBox styling */
+.combo-box {
+    -fx-background-color: #FBF5F3; /* Dark gray background */
+    -fx-border-color: #FBF5F3; /* Medium gray border */
+    -fx-border-width: 1px;
+    -fx-font-size: 16px; /* Font size */
+    -fx-border-radius: 50px;
+    -fx-background-radius: 50px;
+}
+
+
+
+/* CheckBox and RadioButton styling */
+.check-box, .radio-button {
+    -fx-text-fill: #FBF5F3; /* White text */
+    -fx-font-size: 16px; /* Font size */
+}
+
+.check-box .box, .radio-button .radio {
+    -fx-background-color: #333333; /* Dark gray background for the checkbox/radio */
+    -fx-border-color: #444444; /* Medium gray border */
+}
+
+/* ScrollPane styling */
+.scroll-pane {
+    -fx-background-color: #1B1A1A; /* Dark gray background */
+}
+
+/* MenuBar styling */
+.menu-bar {
+    -fx-background-color: #444444; /* Medium gray background */
+    -fx-text-fill: #FBF5F3; /* White text */
+}
+
+.menu-bar .menu {
+    -fx-background-color: #333333; /* Dark gray background for menus */
+    -fx-text-fill: #FBF5F3; /* White text */
+}
+
+.menu-bar .menu-item {
+    -fx-background-color: #333333; /* Dark gray for menu items */
+    -fx-text-fill: #FBF5F3; /* White text */
+}
+
+.menu-bar .menu-item:hover {
+    -fx-background-color: #1B1A1A; /* Slightly lighter dark gray on hover */
+}
+
+/* Dialogs and Alerts */
+.alert {
+    -fx-background-color: #333333; /* Dark gray background */
+    -fx-text-fill: #FBF5F3; /* White text */
+}
+
+.alert .header-panel {
+    -fx-background-color: #1B1A1A; /* Slightly lighter dark gray */
+}
+
+.alert .content {
+    -fx-text-fill: #FBF5F3; /* White text */
+}

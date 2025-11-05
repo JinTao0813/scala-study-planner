@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.SplitPane?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<BorderPane prefHeight="1000.0" prefWidth="1800.0" xmlns="http://javafx.com/javafx/8.0.171" xmlns:fx="http://javafx.com/fxml/1" fx:controller="jt.studyplanner.view.RootLayoutController">
+  <center>
+    <SplitPane dividerPositions="0.5">
+      <items>
+        <AnchorPane fx:id="sideMenu" minHeight="800.0" minWidth="200.0" prefHeight="600.0" prefWidth="200.0">
+               <children>
+                  <VBox alignment="TOP_CENTER" layoutX="50.0" prefHeight="200.0" prefWidth="100.0" spacing="30.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+                     <children>
+                        <StackPane prefHeight="93.0" prefWidth="200.0">
+                           <children>
+                              <Label fx:id="clockLabel" style="-fx-font-size: 26;" text="Clock">
+                                 <font>
+                                    <Font size="20.0" />
+                                 </font>
+                              </Label>
+                           </children>
+                        </StackPane>
+                        <Label fx:id="usernameLabel" style="-fx-font-size: 26;" text="Username">
+                           <font>
+                              <Font size="20.0" />
+                           </font>
+                        </Label>
+                     </children>
+                  </VBox>
+                  <VBox spacing="40.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="250.0">
+                     <children>
+                        <Button fx:id="dashboardButton" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" mnemonicParsing="false" onAction="#loadDashboard" prefHeight="65.0" prefWidth="160.0" text="Dashboard">
+                           <graphic>
+                              <ImageView fx:id="dashboardImg" fitHeight="24.0" fitWidth="24.0" pickOnBounds="true" preserveRatio="true" />
+                           </graphic></Button>
+                        <Button fx:id="curriculumButton" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" mnemonicParsing="false" onAction="#loadCurriculum" prefHeight="65.0" prefWidth="160.0" text="Curriculum">
+                           <graphic>
+                              <ImageView fx:id="curriculumImg" fitHeight="24.0" fitWidth="24.0" pickOnBounds="true" preserveRatio="true" />
+                           </graphic></Button>
+                        <Button fx:id="revisionButton" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" mnemonicParsing="false" onAction="#loadRevision" prefHeight="65.0" prefWidth="160.0" text="Revision">
+                           <graphic>
+                              <ImageView fx:id="revisionImg" fitHeight="24.0" fitWidth="24.0" pickOnBounds="true" preserveRatio="true" />
+                           </graphic></Button>
+                        <Button fx:id="logsButton" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" mnemonicParsing="false" onAction="#loadLogs" prefHeight="65.0" prefWidth="160.0" text="Logs">
+                           <graphic>
+                              <ImageView fx:id="logsImg" fitHeight="24.0" fitWidth="24.0" pickOnBounds="true" preserveRatio="true" />
+                           </graphic>
+                        </Button>
+                     </children>
+                     <padding>
+                        <Insets left="20.0" right="20.0" />
+                     </padding>
+                  </VBox>
+                  <VBox alignment="TOP_CENTER" prefHeight="210.0" prefWidth="200.0" spacing="20.0" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0">
+                     <children>
+
+                               <HBox spacing="10.0">
+                             <Label text="Hours:" />
+                             <TextField fx:id="hoursField" prefWidth="50" />
+                           <padding>
+                              <Insets left="20.0" />
+                           </padding>
+                         </HBox>
+                         <HBox spacing="10">
+                             <Label text="Minutes:" />
+                             <TextField fx:id="minutesField" prefWidth="50" />
+                           <padding>
+                              <Insets left="20.0" />
+                           </padding>
+                         </HBox>
+                         <Label fx:id="countdownLabel" style="-fx-font-size: 20px;" text="00:00:00" />
+                        <HBox alignment="CENTER" spacing="20.0">
+                           <children>
+                               <Button fx:id="resetButton" onAction="#handleResetTimer" style="-fx-background-color: #D14A5C;" text="Reset" />
+                               <Button fx:id="startButton" onAction="#handleStartTimer" style="-fx-background-color: #69D87C;" text="Start" />
+                           </children>
+                        </HBox>
+                     </children>
+                  </VBox>
+               </children></AnchorPane>
+        <AnchorPane fx:id="mainContent" minHeight="800.0" minWidth="1600.0" prefHeight="800.0" prefWidth="1600.0">
+          <!-- Main content will be dynamically loaded here -->
+        </AnchorPane>
+      </items>
+    </SplitPane>
+  </center>
+</BorderPane>

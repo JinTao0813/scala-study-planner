@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.geometry.Rectangle2D?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="800.0" prefWidth="1600.0" stylesheets="@DarkTheme.css" xmlns="http://javafx.com/javafx/8.0.171" xmlns:fx="http://javafx.com/fxml/1" fx:controller="jt.studyplanner.view.DashboardViewController">
+   <children>
+      <!-- ImageView spanning the entire width and height of the screen -->
+      <ImageView fx:id="bannerImg" fitHeight="1000.0" fitWidth="1600.0" opacity="0.8" pickOnBounds="true" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+         <viewport>
+            <Rectangle2D />
+         </viewport>
+      </ImageView>
+      <!-- VBox to hold calendar and labels, positioned towards the right -->
+      <VBox alignment="TOP_RIGHT" prefHeight="800.0" prefWidth="1600.0" spacing="10.0" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+         <children>
+            <HBox alignment="CENTER_LEFT" prefHeight="250.0" prefWidth="200.0">
+               <children>
+                  <Label fx:id="dashboardLabel" style="-fx-font-size: 36px;" text="Jin Tao's Dashboard">
+                     <font>
+                        <Font size="36.0" />
+                     </font>
+                     <padding>
+                        <Insets left="50.0" />
+                     </padding>
+                  </Label>
+               </children>
+            </HBox>
+            <!-- HBox for month and year labels, navigation buttons -->
+            <HBox alignment="CENTER_RIGHT" maxWidth="617.0" prefHeight="55.0" prefWidth="617.0" spacing="20.0" style="-fx-padding: 10px;">
+               <children>
+                  <Button mnemonicParsing="false" onAction="#showEvents" prefHeight="35.0" prefWidth="180.0" text="View All Events" />
+                  <HBox alignment="CENTER" prefHeight="35.0" prefWidth="244.0" spacing="10.0">
+                     <children>
+                        <Label fx:id="monthLabel" alignment="CENTER" prefHeight="35.0" prefWidth="117.0" style="-fx-text-fill: black; -fx-font-size: 24px;" text="December" />
+                        <Label fx:id="yearLabel" alignment="CENTER" prefHeight="35.0" prefWidth="62.0" style="-fx-text-fill: black; -fx-font-size: 24px;" text="2024" />
+                     </children>
+                  </HBox>
+                  <HBox alignment="CENTER_RIGHT" spacing="10.0">
+                     <children>
+                        <Button onAction="#prevMonth">
+                           <graphic>
+                              <ImageView fx:id="leftButtonImg" fitHeight="16.0" fitWidth="16.0" pickOnBounds="true" preserveRatio="true" />
+                           </graphic>
+                        </Button>
+                        <Button onAction="#nextMonth">
+                           <graphic>
+                              <ImageView fx:id="rightButtonImg" fitHeight="16.0" fitWidth="16.0" pickOnBounds="true" preserveRatio="true" />
+                           </graphic>
+                        </Button>
+                        <Button onAction="#refreshCalendar">
+                           <graphic>
+                              <ImageView fx:id="refreshButtonImg" fitHeight="20.0" fitWidth="20.0" pickOnBounds="true" preserveRatio="true" />
+                           </graphic>
+                        </Button>
+                     </children>
+                  </HBox>
+               </children>
+               <VBox.margin>
+                  <Insets right="200.0" />
+               </VBox.margin>
+            </HBox>
+            <!-- GridPane for the calendar -->
+            <GridPane fx:id="calendarGrid" alignment="CENTER" hgap="10.0" prefHeight="142.0" prefWidth="1600.0" vgap="10.0">
+               <!-- Calendar cells go here -->
+            </GridPane>
+         </children>
+      </VBox>
+   </children>
+</AnchorPane>
